@@ -1,6 +1,6 @@
 # <img src="RhinoUserTextDatabase/icon.ico" width="48" align="top" /> UserText DB
 
-![Version](https://img.shields.io/badge/version-1.1.48_Beta-blue.svg)
+![Version](https://img.shields.io/badge/version-1.1.49_Beta-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Rhino_8_(Windows_%7C_Mac)-black.svg)
 ![Brand](https://img.shields.io/badge/by-Enzyme-4CAF50.svg)
 
@@ -168,6 +168,10 @@ Enable the `.*` toggle button next to the search bar to bypass standard text sea
 ---
 
 ## 📝 Changelog
+
+### 1.1.49-beta
+**Fixes**
+- Very short panels (around 200 px tall): the grid now gets priority and shows its rows; the settings collapse to their tab headers and can be opened by dragging the divider ([#1](https://github.com/ENZYME-APD/UserTextDB-Public/issues/1)).
 
 ### 1.1.48-beta
 **New**
